@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="변성진, 웹 개발자">
+<rect width="1200" height="300" rx="20" fill="#1c2830"/>
+<g font-family="Pretendard,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+<text x="72" y="142" font-size="68" font-weight="800" fill="#ffffff">변성진</text>
+<text x="74" y="192" font-size="26" font-weight="600" fill="#ffc91f">화면부터 서버까지 만드는 웹 개발자</text>
+<text x="74" y="230" font-size="20" fill="#a9b7c0">React · Vue · Spring Boot · FastAPI</text>
+</g>
+<g fill="#3b4a55"><rect x="740" y="70" width="44" height="160" rx="6"/><rect x="840" y="70" width="44" height="160" rx="6"/><rect x="940" y="70" width="44" height="160" rx="6"/><rect x="1040" y="70" width="44" height="160" rx="6"/></g>
+<path id="r" d="M690 46H712V254H812V46H912V254H1012V46H1112V190" fill="none" stroke="#ffc91f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#ffffff"><circle cx="712" cy="180" r="11"/><circle cx="812" cy="120" r="11"/><circle cx="912" cy="170" r="11"/><circle cx="1012" cy="100" r="11"/><circle cx="1112" cy="190" r="11"/></g>
+<circle r="13" fill="#ffc91f" stroke="#ffffff" stroke-width="5"><animateMotion dur="9s" repeatCount="indefinite" path="M690 46H712V254H812V46H912V254H1012V46H1112V190"/></circle>
+</svg>
