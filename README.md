@@ -5,12 +5,9 @@ React로 화면을 만들고, Spring Boot와 FastAPI로 서버까지 직접 만�
 
 ## 프로젝트
 
-<table>
-<tr>
-<td width="260" align="center"><a href="https://github.com/byun970/wms-api"><img src="https://raw.githubusercontent.com/byun970/wms-api/main/docs/picking.png" width="150" alt="WMS 피킹 내비 화면" /></a></td>
-<td>
-
 ### [WMS 피킹 내비게이션](https://github.com/byun970/wms-api)
+
+<a href="https://github.com/byun970/wms-api"><img src="https://raw.githubusercontent.com/byun970/wms-api/main/docs/picking.png" width="150" alt="WMS 피킹 내비 화면" /></a>
 
 물류센터에서 일한 경험으로 만들고 있는, 덜 걷는 피킹 순서를 안내하는 서비스
 
@@ -20,13 +17,11 @@ React로 화면을 만들고, Spring Boot와 FastAPI로 서버까지 직접 만�
 
 `Spring Boot` `JPA` `MySQL` `Docker` `Vue 3` · [화면 레포](https://github.com/byun970/wms-web)
 
-</td>
-</tr>
-<tr>
-<td width="260" align="center"><a href="https://fctactics.vercel.app"><img src="https://raw.githubusercontent.com/byun970/fctactics/master/public/og-image.png" width="240" alt="FC TACTICS" /></a></td>
-<td>
+<br>
 
 ### [FC TACTICS](https://github.com/byun970/fctactics)
+
+<a href="https://fctactics.vercel.app"><img src="https://raw.githubusercontent.com/byun970/fctactics/master/public/og-image.png" width="240" alt="FC TACTICS" /></a>
 
 FC온라인 전적, 스쿼드, 플레이 스타일을 보여주는 전적 검색 사이트
 
@@ -34,10 +29,6 @@ FC온라인 전적, 스쿼드, 플레이 스타일을 보여주는 전적 검색
 - [AI 코치 서버](https://github.com/byun970/fctactics-ai): 전술 문서를 근거로 답하는 **RAG 챗봇**. SSE 스트리밍 응답, 출처 표시, 관련 문서가 없으면 답을 지어내지 않도록 유사도 기준 적용
 
 `React` `TypeScript` `TanStack Query` `FastAPI` `LangChain` `Chroma` `Gemini` · [사이트 바로가기](https://fctactics.vercel.app)
-
-</td>
-</tr>
-</table>
 
 ## 기술
 
